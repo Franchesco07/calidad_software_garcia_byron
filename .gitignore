@@ -1,0 +1,248 @@
+==========================================
+
+Dependencies & Package Managers
+
+==========================================
+
+/node_modules/
+/.pnp
+/.pnp.js
+/.yarn/
+!/.yarn/patches
+!/.yarn/plugins
+!/.yarn/releases
+!/.yarn/sdks
+!/.yarn/versions
+
+Package manager logs
+
+*/npm-debug.log
+*/yarn-debug.log
+*/yarn-error.log
+*/lerna-debug.log
+*/pnpm-debug.log
+
+==========================================
+
+Build & Output Directories (NestJS, React, TS)
+
+==========================================
+
+/dist/
+/build/
+/out/
+/.next/
+/.nuxt/
+/.vuepress/dist
+/.serverless/
+/.fusebox/
+/.dynamodb/
+
+TypeScript Cache & Output
+
+/tsconfig.tsbuildinfo
+/*.tsbuildinfo
+
+==========================================
+
+Environment Variables & Secrets
+
+==========================================
+
+/.env
+/.env.local
+/.env.development.local
+*/.env.test.local
+/.env.production.local
+/.env.local
+!/.env.example
+!/.env.template
+
+==========================================
+
+Testing & Coverage
+
+==========================================
+
+/coverage/
+/.nyc_output/
+/.jest/
+/cypress/screenshots/
+/cypress/videos/
+/.playwright/
+
+==========================================
+
+IDEs & Editor Configurations
+
+==========================================
+
+Visual Studio Code
+
+/.vscode/
+!/.vscode/extensions.json
+!/.vscode/settings.json
+!/.vscode/tasks.json
+!*/.vscode/launch.json
+
+JetBrains (WebStorm, IntelliJ)
+
+/.idea/
+/.iw
+/.iws
+
+OS Generated Files
+
+/.DS_Store
+/.DS_Store?
+*/._
+/.Spotlight-V100
+/.Trashes
+/ehthumbs.db
+/Thumbs.db
+
+==========================================
+
+Logs, Cache & Temporary Files
+
+==========================================
+
+/logs/
+/*.log
+/.cache/
+/.eslintcache
+/.stylelintcache
+/.prettiercache
+/.parcel-cache/
+/.swc/
+/.turbo/
+
+==========================================
+
+NestJS Specific
+
+==========================================
+
+NestJS CLI build outputs
+
+/dist/
+/*.js.map
+
+==========================================
+
+Miscellaneous
+
+==========================================
+
+/.pid
+/.seed
+/*.pid.lock
+/pids
+
+# ==========================================
+# Dependencias y Administradores de Paquetes
+# ==========================================
+node_modules/
+.pnpm-store/
+.yarn/
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+yarn-error.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Compilados y Builds (React + NestJS)
+# ==========================================
+# NestJS / TypeScript
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Next.js / Vite / React artifacts
+.next/
+.vite/
+.output/
+.parcel-cache/
+
+# ==========================================
+# Pruebas Unitarias y Cobertura (Jest / Vitest)
+# ==========================================
+coverage/
+.nyc_output/
+*.lcov
+.stryker-tmp/
+
+# ==========================================
+# Pruebas End-to-End (E2E)
+# ==========================================
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Detritus de pruebas / Mocks generados
+*.spec.ts.snap
+*.test.ts.snap
+
+# ==========================================
+# Variables de Entorno y Secretos
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.staging
+*.pem
+
+# No ignorar el ejemplo/plantilla de variables
+!.env.example
+
+# ==========================================
+# IDEs y Editores de Código
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================================
+# Sistema Operativo y Logs
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+logs/
+*.log
+
+# ==========================================
+# Caché de Herramientas (Linters, Monorepos)
+# ==========================================
+.eslintcache
+.stylelintcache
+.turbo/
+.nx/
