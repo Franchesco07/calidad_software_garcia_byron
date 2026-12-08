@@ -1,5 +1,5 @@
 const { registrarMisiones } = 
-require('../../../src/matchers/toStrictEqual/registrarMisiones');
+require('../../../src/matchers/01_igualdad/toStrictEqual/registrarMisiones');
 describe('registrarMisiones', () => {
     test('Registrar una misión con los datos proporcionados', () => {
         const nombre = 'mision de prueba';
