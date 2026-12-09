@@ -1,8 +1,26 @@
-function obtenerEnergia(heroes, nombre) {
-    const heroe = heroes.find(heroe => heroe.modelo === nombre)
+function calcularPoderMjolnir(energiaBase, cantidadRayos, hayTormenta){
+    let poder = energiaBase+cantidadRayos*25;
+    if (hayTormenta ){
+        poder*=1.5;
+    }
+    return poder
+} 
 
-    return heroe?.energia;
-    
+
+function calcularProduccionEnergetica(
+    moduloPrincipal, moduloSecundario, moduloAuxiliar
+){
+    return moduloPrincipal +
+        moduloSecundario+
+        moduloAuxiliar
 }
 
-module.exports = {obtenerEnergia};
+function procesarLecturaEnergetica(lectura){
+    return Number (lectura)
+}
+
+
+module.exports = {calcularPoderMjolnir,
+    calcularProduccionEnergetica,
+    procesarLecturaEnergetica
+};
